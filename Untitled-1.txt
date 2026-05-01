@@ -1,0 +1,10 @@
+
+import pandas as pd
+x=pd.Series([1,2,3,4,5])
+
+data={"state":["Lagos","Kaduna","Ilorin","Niger"],
+      "year":["2000","2001","2002","2003"],
+      "pop":[1.5,1.6,1.7,1.8,]
+    }
+frame=pd.DataFrame(data)
+data
